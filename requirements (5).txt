@@ -1,0 +1,12 @@
+streamlit>=1.40
+earthengine-api>=1.0
+geopandas>=1.0
+pyogrio
+shapely>=2.0
+rasterio
+pandas
+numpy
+matplotlib>=3.7
+plotly>=5.20
+requests
+spyndex
